@@ -1,0 +1,27 @@
+# Week 05 Evidence Report
+## Defensive Security & Remediation
+
+Lab: Validate Ticket Input Offline
+
+Tool: Python 3
+
+File tested: lesson.py
+
+### Test Results
+
+1. Valid title and normal priority – True MATCH
+2. Blank title – False MATCH
+3. Title exceeding 80 characters – False MATCH
+4. Invalid priority – False MATCH
+
+### Observation
+The Python validation function accepted the valid ticket and rejected all three invalid inputs.
+
+### Evidence
+The program was executed locally using Python on Windows. All four test cases returned MATCH.
+
+### Limitation
+This is a standalone offline validation example. It does not implement a complete Web API, authentication, authorization, or database security.
+
+### Conclusion
+The lab demonstrates how input validation helps prevent invalid ticket data from being accepted.

@@ -1,0 +1,6 @@
+control,expected,status,evidence,owner,next_action
+identity,required,not assessed,not tested,API developer,implement and verify authentication
+ownership,server enforced,not assessed,not tested,API developer,test owner and non-owner access
+input,title 1 to 80 characters,match,lesson.py all 4 test cases MATCH,Developer,review validation requirements
+logging,no raw credentials,not assessed,not tested,not tested,Security reviewer,review log contents
+errors,generic and useful,not assessed,not tested,not tested,API developer,review error responses
